@@ -16,6 +16,11 @@ test("recruiter navigation and seven project case studies are reachable", async 
   await expect(page.getByRole("heading", {level:1})).toHaveText("Reserve stock without overselling");
   await page.getByRole("link", {name:"Why a transactional outbox is not exactly-once delivery"}).click();
   await expect(page.getByRole("heading", {level:1})).toContainText("transactional outbox");
+  const legacy = await request.get("/projects/lifeops", {maxRedirects: 0});
+  expect(legacy.status()).toBe(307);
+  expect(legacy.headers()["location"]).toBe("https://portfolios-rho-rouge.vercel.app/projects/lifeops");
+  const education = await request.get("/education", {maxRedirects: 0});
+  expect(education.headers()["location"]).toBe("/about");
   const sitemap = await (await request.get("/sitemap.xml")).text();
   expect(sitemap).toContain("/writing/inventory-reservations");
   expect(sitemap).toContain("/writing/transactional-outbox");
