@@ -17,7 +17,7 @@ npm run test:e2e
 npm run dev
 ```
 
-The first site visit uses the dark theme. The theme toggle persists locally. Open the page navigator with Cmd/Ctrl+K. The online résumé can be printed or saved as a PDF without including private contact details.
+The first site visit uses the dark theme. The theme toggle persists locally. Open the page navigator with Cmd/Ctrl+K. The online résumé can be printed or downloaded as a PDF without including private contact details.
 
 - [Architecture and maintenance](docs/architecture.md)
 - [Content verification](docs/content-verification.md)

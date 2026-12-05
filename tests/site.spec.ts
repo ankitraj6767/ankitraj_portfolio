@@ -82,3 +82,18 @@ test("project filtering and the interactive labs update on input", async ({page}
   await page.getByRole("button",{name:"Advance +1 s"}).click();
   await expect(page.getByText(/2\/5 tokens/)).toBeVisible();
 });
+
+test("the public résumé matches the latest edition and downloads as a PDF", async ({ page, request }) => {
+  await page.goto("/resume");
+  await expect(page.getByRole("heading", { name: "Ankit Raj", exact:true })).toBeVisible();
+  await expect(page.getByText("Azure and CI/CD:")).toBeVisible();
+  await expect(page.getByText("R.P.S. College (BSEB)")).toBeVisible();
+  await expect(page.getByRole("link", { name:"ShopHub" })).toHaveAttribute("href", "/projects/shophub");
+  expect(await page.locator('a[href^="tel:"]').count()).toBe(0);
+  const href = await page.getByRole("link", { name:"Download PDF" }).getAttribute("href");
+  expect(href).toBe("/ankit-raj-resume.pdf");
+  const pdf = await request.get(href!);
+  expect(pdf.status()).toBe(200);
+  expect(pdf.headers()["content-type"]).toContain("application/pdf");
+  expect((await pdf.body()).subarray(0,5).toString()).toBe("%PDF-");
+});

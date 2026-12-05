@@ -23,12 +23,16 @@ export const experience = [
     intro: 'Build and maintain Java services for enterprise analytics, where a single user action can depend on querying, configuration, and durable interaction state.',
     contributions: [
       {
+        title: 'Distributed services',
+        detail: 'Built and maintained Java 21, Spring Boot, and MongoDB microservices, delivering 90+ tracked enhancements and defect fixes (résumé-reported).',
+      },
+      {
         title: 'Analytics APIs',
-        detail: 'Designed REST APIs and OpenAPI specifications for pivot and chart workflows, including search, sorting, filtering, and session context.',
+        detail: 'Designed REST APIs and OpenAPI specifications for pivot and chart workflows, including search, sorting, filtering, context management, and session keep-alive.',
       },
       {
         title: 'Persistent workspaces',
-        detail: 'Implemented saved pivot views, expanded state, user-specific preferences, and configuration for filters and computed measures.',
+        detail: 'Implemented saved pivot views, expanded state, user-specific preferences, and anchor filters, consolidated views, and computed measures.',
       },
       {
         title: 'Spreadsheet workflows',
@@ -36,16 +40,20 @@ export const experience = [
       },
       {
         title: 'Reliability and delivery',
-        detail: 'Improved payloads and cache behaviour, added automated regression checks, and supported deployment and monitoring on Azure.',
+        detail: 'Improved API latency by 25% (résumé-reported) through payload and cache optimization, and expanded automated regression testing.',
+      },
+      {
+        title: 'Azure and CI/CD',
+        detail: 'Supported deployment, configuration, monitoring, and maintenance across development, test, and production, and automated CI/CD workflows.',
       },
     ],
-    stack: ['Java 21', 'Spring Boot', 'MongoDB', 'OpenAPI', 'Apache POI', 'Redis', 'Caffeine', 'JUnit 5', 'Mockito', 'WireMock', 'Azure'],
+    stack: ['Java 21', 'Spring Boot', 'Spring Data', 'MongoDB', 'OpenAPI', 'Azure', 'Apache POI', 'Kafka', 'Redis', 'Caffeine', 'JUnit 5', 'Mockito', 'WireMock', 'Playwright', 'Postman', 'Gradle', 'GitHub Actions'],
   },
   {
     role: 'Software Development Engineer Intern',
     dates: 'Jan 2024 – Jun 2024',
     start: '2024-01',
-    team: 'Backend integration',
+    team: 'MDAP Backend Integration',
     intro: 'Worked with experienced engineers to develop enterprise Java services and understand how configuration and integration boundaries affect downstream behaviour.',
     contributions: [
       {

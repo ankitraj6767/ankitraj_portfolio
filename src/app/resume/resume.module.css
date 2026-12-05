@@ -18,7 +18,11 @@
 .document .inline { list-style: none; padding: 0; }
 .document li + li { margin-top: 0.3rem; }
 .document .inline li + li { margin-top: 0; }
+.document .skills { list-style: none; padding: 0; }
+.stack { margin-top: 0.45rem; }
 .meta { font-size: 0.9em; opacity: 0.84; }
+
+@page { size: A4; margin: 12mm 14mm; }
 
 @media print {
   .resume {
@@ -27,11 +31,11 @@
     margin: 0 !important;
     padding: 0 !important;
     max-width: none !important;
-    font: 10pt/1.4 system-ui, sans-serif;
+    font: 9.5pt/1.3 system-ui, sans-serif;
   }
 
-  .resume :global(.route-hero) { padding: 0 0 8pt !important; }
-  .resume :global(.route-hero) h1 { font-size: 24pt !important; margin: 0 !important; }
+  .resume :global(.route-hero) { padding: 0 0 4pt !important; }
+  .resume :global(.route-hero) h1 { font-size: 21pt !important; margin: 0 !important; }
   .resume :global(.route-hero) p { color: #222 !important; margin: 3pt 0 !important; }
   .resume :global(.eyebrow),
   .actions, .printButton,
@@ -41,10 +45,12 @@
   :global(body):has(.resume) :global(nav) { display: none !important; }
   :global(body):has(.resume), :global(html):has(.resume) { background: #fff !important; }
   .document { background: #fff !important; color: #111 !important; border: 0 !important; padding: 0 !important; box-shadow: none !important; }
-  .document section + section { margin-top: 7pt; padding-top: 4pt; border-color: #ccc; }
+  .document section + section { margin-top: 6pt; padding-top: 4pt; border-color: #ccc; }
   .document section { break-inside: avoid; }
-  .document h2 { font-size: 14pt; }
-  .document h3 { font-size: 11pt; break-after: avoid; }
+  .document li + li { margin-top: 1.5pt; }
+  .document h2, .document h3 { margin-top: 2pt; margin-bottom: 2pt; }
+  .document h2 { font-size: 12pt; }
+  .document h3 { font-size: 10pt; break-after: avoid; }
   .document h2, .document h3, .document a { color: #111 !important; }
-  .document p, .document ul { margin-block: 3pt !important; }
+  .document p, .document ul { margin-block: 2pt !important; }
 }

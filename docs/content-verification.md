@@ -9,5 +9,5 @@
 | LeetCode | Public profile confirms Knight; historical rating not independently confirmed. |
 | CodeChef / Hack This Fall | Exact rating or win not independently verified; do not publish either as fact. |
 | Live products and scale | No adoption, revenue, SLA, or scale claims. No unverified public demo links. |
-| Résumé | Public HTML and print/Save-as-PDF version only. Do not check in the original PDF or personal phone number. |
+| Résumé | Public HTML, print, and a PDF generated from the public page. Do not check in the original PDF or personal phone number. |
 | Journal | Draft copy is not public or attributed; explicit editorial review before publication. |
