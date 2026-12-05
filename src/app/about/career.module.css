@@ -1,0 +1,39 @@
+.career {
+  padding-bottom: clamp(2.5rem, 7vw, 5.5rem);
+}
+
+.career section + section {
+  margin-top: clamp(2rem, 5vw, 4.25rem);
+}
+
+.career :global(.section-head) {
+  display: block;
+}
+
+.cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+.cards > * {
+  min-width: 0;
+}
+
+.cards :global(.eyebrow) {
+  margin-bottom: 0.6rem;
+}
+
+.cards :global(.text-link),
+.cards :global(.button) {
+  display: inline-flex;
+  margin-top: 0.8rem;
+}
+
+.cards :global(.button) {
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+@media (max-width: 700px) {
+  .cards { grid-template-columns: minmax(0, 1fr); }
+}

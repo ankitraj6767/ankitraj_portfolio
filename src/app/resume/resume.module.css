@@ -1,0 +1,50 @@
+.resume { padding-bottom: clamp(2.5rem, 7vw, 5.5rem); }
+.actions { margin-top: 1rem; }
+
+.actions, .inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.document section + section {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid currentColor;
+}
+
+.document h3, .document h2 { margin-bottom: 0.4rem; }
+.document ul { padding-inline-start: 1.25rem; }
+.document .inline { list-style: none; padding: 0; }
+.document li + li { margin-top: 0.3rem; }
+.document .inline li + li { margin-top: 0; }
+.meta { font-size: 0.9em; opacity: 0.84; }
+
+@media print {
+  .resume {
+    background: #fff !important;
+    color: #111 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+    font: 10pt/1.4 system-ui, sans-serif;
+  }
+
+  .resume :global(.route-hero) { padding: 0 0 8pt !important; }
+  .resume :global(.route-hero) h1 { font-size: 24pt !important; margin: 0 !important; }
+  .resume :global(.route-hero) p { color: #222 !important; margin: 3pt 0 !important; }
+  .resume :global(.eyebrow),
+  .actions, .printButton,
+  :global(body):has(.resume) > :global(.skip),
+  :global(body):has(.resume) > :global(header),
+  :global(body):has(.resume) > :global(footer),
+  :global(body):has(.resume) :global(nav) { display: none !important; }
+  :global(body):has(.resume), :global(html):has(.resume) { background: #fff !important; }
+  .document { background: #fff !important; color: #111 !important; border: 0 !important; padding: 0 !important; box-shadow: none !important; }
+  .document section + section { margin-top: 7pt; padding-top: 4pt; border-color: #ccc; }
+  .document section { break-inside: avoid; }
+  .document h2 { font-size: 14pt; }
+  .document h3 { font-size: 11pt; break-after: avoid; }
+  .document h2, .document h3, .document a { color: #111 !important; }
+  .document p, .document ul { margin-block: 3pt !important; }
+}

@@ -1,0 +1,12 @@
+.shell{display:grid;gap:1.2rem;min-width:0}
+.shell p{max-width:70ch}
+.options{display:flex;gap:.65rem;flex-wrap:wrap}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.75rem;list-style:none;padding:0;margin:0}
+.flow button{width:100%;min-height:5.3rem;display:grid;gap:.35rem;text-align:left;align-content:center;padding:.85rem 1rem;border:1px solid color-mix(in srgb,currentColor 23%,transparent);color:inherit;border-radius:.8rem;background:transparent;font:inherit;cursor:pointer}
+.flow button[aria-current]{border-color:#818cf8;background:color-mix(in srgb,#818cf8 16%,transparent)}
+.number{font-size:.74rem;font-family:monospace;opacity:.8}
+@media(min-width:68rem){
+ .flow li{position:relative}
+ .flow li:not(:last-child)::after{content:"";position:absolute;z-index:-1;height:1px;top:50%;width:.75rem;left:100%;background:currentColor;opacity:.3;pointer-events:none}
+ .flow{isolation:isolate}
+}
