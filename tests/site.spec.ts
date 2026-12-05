@@ -10,7 +10,15 @@ test("recruiter navigation and seven project case studies are reachable", async 
     expect((await request.get("/"+path)).status(), path).toBe(200);
   }
   await expect(page.getByRole("main")).toHaveCount(1);
-  expect((await request.get("/writing")).status()).toBe(404);
+  await page.getByRole("link", {name:"Engineering journal"}).click();
+  await expect(page).toHaveURL(/\/writing$/);
+  await page.getByRole("link", {name:"Reserve stock without overselling"}).click();
+  await expect(page.getByRole("heading", {level:1})).toHaveText("Reserve stock without overselling");
+  await page.getByRole("link", {name:"Why a transactional outbox is not exactly-once delivery"}).click();
+  await expect(page.getByRole("heading", {level:1})).toContainText("transactional outbox");
+  const sitemap = await (await request.get("/sitemap.xml")).text();
+  expect(sitemap).toContain("/writing/inventory-reservations");
+  expect(sitemap).toContain("/writing/transactional-outbox");
 });
 test("keyboard palette, focus, theme, and system map work", async ({page}) => {
   await page.goto("/");
@@ -39,7 +47,7 @@ test("home has no viewport overflow across the supported device widths", async (
   await expect(page.getByRole("navigation",{name:"Mobile"}).getByRole("link",{name:"Contact"})).toBeVisible();
 });
 test("Axe finds no WCAG A/AA violations on launch routes in both themes", async ({page}) => {
-  for (const path of ["/","/projects","/resume","/architecture","/lab","/contact"]) {
+  for (const path of ["/","/projects","/resume","/architecture","/lab","/contact","/writing","/writing/transactional-outbox"]) {
     await page.goto(path);
     const violations=(await new AxeBuilder({page}).withTags(["wcag2a","wcag2aa","wcag21a","wcag21aa"]).analyze()).violations;
     expect(violations.map(v=>[v.id,v.nodes.map(n=>n.target)]),path).toEqual([]);

@@ -5,5 +5,5 @@ export function getSiteUrl() {
   return new URL(url);
 }
 export const navigation = [
-  ["Home", "/"], ["Projects", "/projects"], ["Experience", "/experience"], ["Architecture", "/architecture"], ["About", "/about"], ["Skills", "/skills"], ["Achievements", "/achievements"], ["GitHub", "/github"], ["Developer lab", "/lab"], ["Résumé", "/resume"], ["Contact", "/contact"],
+  ["Home", "/"], ["Projects", "/projects"], ["Experience", "/experience"], ["Architecture", "/architecture"], ["Journal", "/writing"], ["About", "/about"], ["Skills", "/skills"], ["Achievements", "/achievements"], ["GitHub", "/github"], ["Developer lab", "/lab"], ["Résumé", "/resume"], ["Contact", "/contact"],
 ] as const;

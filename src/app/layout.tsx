@@ -22,7 +22,7 @@ export default function RootLayout({children}: Readonly<{children: React.ReactNo
       <footer className="site-footer">
         <div className="wrap footer-inner">
           <div><Link className="brand" href="/"><span className="brand-mark"><Monogram/></span><span>Ankit Raj<span className="brand-role">Hyderabad, India</span></span></Link><p className="muted">Engineering systems. Building products.</p></div>
-          <nav aria-label="Footer"><Link href="/skills">Skills</Link><Link href="/achievements">Achievements</Link><Link href="/lab">Developer lab</Link><Link href="/github">GitHub dashboard</Link><Link href="/resume">Résumé</Link><Link href="/contact">Contact</Link></nav>
+          <nav aria-label="Footer"><Link href="/skills">Skills</Link><Link href="/achievements">Achievements</Link><Link href="/lab">Developer lab</Link><Link href="/writing">Engineering journal</Link><Link href="/github">GitHub dashboard</Link><Link href="/resume">Résumé</Link><Link href="/contact">Contact</Link></nav>
           <div className="footer-links"><a href="https://github.com/ankitraj6767">GitHub ↗</a><a href="https://www.linkedin.com/in/ankit-raj-427510216/">LinkedIn ↗</a></div>
         </div>
       </footer>
